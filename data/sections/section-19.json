@@ -1,0 +1,1864 @@
+[
+  {
+    "id": 1801,
+    "part": 3,
+    "section": 19,
+    "word": "deduce",
+    "pos": "動詞",
+    "meaning": "を推測する，演繹する",
+    "subMeanings": [
+      "推論する",
+      "結論を導き出す"
+    ],
+    "phonetic": "/dɪˈduːs/",
+    "etymology": "de-（下へ・離れて）+ duce（導く）→ 前提や証拠から結論を引き出すイメージ。",
+    "exampleEn": "From the ancient pottery fragments, archaeologists can deduce how local residents traded with neighboring regions.",
+    "exampleJa": "古代の土器の破片から、考古学者は当時の住民が近隣地域とどのように交易していたかを推測できる。",
+    "confusables": "induce（誘発する・帰納する）、reduce（減らす）、infer（推測する）と区別。deduceは一般原理から個別結論を導く演繹的推論。",
+    "themeTag": "思考・判断"
+  },
+  {
+    "id": 1802,
+    "part": 3,
+    "section": 19,
+    "word": "simulate",
+    "pos": "動詞",
+    "meaning": "を模擬実験する，を装う",
+    "subMeanings": [
+      "をまねる",
+      "再現する",
+      "シミュレーションする"
+    ],
+    "phonetic": "/ˈsɪmjuleɪt/",
+    "etymology": "ラテン語 simulare（似せる・まねる）由来。similar（似ている）と同根。",
+    "exampleEn": "Engineers use powerful computers to simulate extreme weather conditions before designing coastal bridges.",
+    "exampleJa": "技術者たちは沿岸部の橋を設計する前に、高性能なコンピューターを使って異常気象の条件を模擬実験する。",
+    "confusables": "stimulate（刺激する：tの有無で頻出混同！）、assimilate（同化する）と区別。",
+    "themeTag": "科学・技術"
+  },
+  {
+    "id": 1803,
+    "part": 3,
+    "section": 19,
+    "word": "merge",
+    "pos": "動詞",
+    "meaning": "を合併する，を融合させる",
+    "subMeanings": [
+      "合併する",
+      "溶け込む",
+      "合流する"
+    ],
+    "phonetic": "/mɜːrdʒ/",
+    "etymology": "ラテン語 mergere（沈める・浸す）由来。境界が沈み込んで一つに混ざるイメージ。",
+    "exampleEn": "The two regional banks announced a plan to merge in order to strengthen their financial stability.",
+    "exampleJa": "その2つの地方銀行は財務の安定性を高めるために合併する計画を発表した。",
+    "confusables": "emerge（現れる）、submerge（水中に沈める）と同根。接頭辞の違いで意味を整理。",
+    "themeTag": "変化・増減"
+  },
+  {
+    "id": 1804,
+    "part": 3,
+    "section": 19,
+    "word": "penetrate",
+    "pos": "動詞",
+    "meaning": "に浸透する，に進出する",
+    "subMeanings": [
+      "を貫く",
+      "を見抜く",
+      "入り込む"
+    ],
+    "phonetic": "/ˈpenətreɪt/",
+    "etymology": "ラテン語 penetrare（奥深くに入り込む）。pen-（内部）から芯まで突き抜けるイメージ。",
+    "exampleEn": "Sunlight can barely penetrate the dense canopy of the tropical rainforest even at midday.",
+    "exampleJa": "正午でさえ、日光は熱帯雨林のうっそうとした樹冠をほとんど貫くことができない。",
+    "confusables": "perpetrate（罪などを犯す）と綴り注意。類義語に pierce（貫く）、permeate（浸透する）。",
+    "themeTag": "変化・増減"
+  },
+  {
+    "id": 1805,
+    "part": 3,
+    "section": 19,
+    "word": "cater",
+    "pos": "動詞",
+    "meaning": "の料理をまかなう，に応える",
+    "subMeanings": [
+      "仕出しをする",
+      "要望を満たす",
+      "需要に応じる"
+    ],
+    "phonetic": "/ˈkeɪtər/",
+    "etymology": "古フランス語 acater（食料を買い集める）に由来。現代では広くニーズに応える意味へ拡張。",
+    "exampleEn": "Modern hotels must cater to diverse dietary needs to attract guests from around the world.",
+    "exampleJa": "現代のホテルは世界中から宿泊客を呼び込むために、多様な食事の要望に応えなければならない。",
+    "confusables": "crater（噴火口・クレーター）と綴り注意。cater to（〜の要望に応える）、cater for（〜の料理をまかなう）の語法を押さえる。",
+    "themeTag": "経済・ビジネス"
+  },
+  {
+    "id": 1806,
+    "part": 3,
+    "section": 19,
+    "word": "assault",
+    "pos": "動詞",
+    "meaning": "に暴行する，を攻撃する",
+    "subMeanings": [
+      "を襲撃する",
+      "激しく非難する"
+    ],
+    "phonetic": "/əˈsɔːlt/",
+    "etymology": "as-（〜へ）+ sault（跳ぶ・襲いかかる）→ 相手に向かって飛びかかるイメージ。",
+    "exampleEn": "Strict laws protect public transit workers from anyone who dares to assault them on duty.",
+    "exampleJa": "厳格な法律が、勤務中に公共交通機関の職員に暴行しようとする者から彼らを守っている。",
+    "confusables": "insult（侮辱する）、result（結果）と綴り・発音注意。類義語に attack（攻撃する）。",
+    "themeTag": "法律・ルール"
+  },
+  {
+    "id": 1807,
+    "part": 3,
+    "section": 19,
+    "word": "torture",
+    "pos": "動詞",
+    "meaning": "を拷問にかける，を苦しめる",
+    "subMeanings": [
+      "責めさいなむ",
+      "ひどく悩ませる"
+    ],
+    "phonetic": "/ˈtɔːrtʃər/",
+    "etymology": "ラテン語 torquere（ねじる・ゆがめる）由来。体をねじって苦痛を与えることから。",
+    "exampleEn": "International treaties strictly prohibit any nation from using methods that torture prisoners of war.",
+    "exampleJa": "国際条約は、いかなる国も戦争捕虜を拷問にかける手法を用いることを厳しく禁じている。",
+    "confusables": "torment（苦しめる：類義語）、distort（ゆがめる：同根語）、texture（感触：綴り注意）。",
+    "themeTag": "法律・ルール"
+  },
+  {
+    "id": 1808,
+    "part": 3,
+    "section": 19,
+    "word": "bleed",
+    "pos": "動詞",
+    "meaning": "出血する",
+    "subMeanings": [
+      "血を流す",
+      "（金などを）搾り取る"
+    ],
+    "phonetic": "/bliːd/",
+    "etymology": "古英語 blēdan 由来で、名詞 blood（血）に対応する動詞形。不規則変化は bleed-bled-bled。",
+    "exampleEn": "If a deep cut continues to bleed for several minutes, you should seek immediate medical care.",
+    "exampleJa": "深い切り傷が数分間も出血し続ける場合は、直ちに医師の手当てを受けるべきだ。",
+    "confusables": "breed（繁殖させる・育てる）と L/R の綴り・発音に要注意。過去形 bled と bread（パン）も区別。",
+    "themeTag": "健康・身体"
+  },
+  {
+    "id": 1809,
+    "part": 3,
+    "section": 19,
+    "word": "erect",
+    "pos": "動詞",
+    "meaning": "を建てる，を直立させる",
+    "subMeanings": [
+      "建立する",
+      "設立する",
+      "築き上げる"
+    ],
+    "phonetic": "/ɪˈrekt/",
+    "etymology": "e-（上へ・外へ）+ rect（まっすぐにする）→ まっすぐ上に立てるイメージ。direct と同根。",
+    "exampleEn": "The city plans to erect a stone monument honoring the volunteers who rebuilt the town.",
+    "exampleJa": "その市は町の再建に尽力したボランティアをたたえる石碑を建てる計画だ。",
+    "confusables": "elect（選出する）と L/R 混同注意！類義語に construct（建設する）、establish（設立する）。",
+    "themeTag": "行動・創造"
+  },
+  {
+    "id": 1810,
+    "part": 3,
+    "section": 19,
+    "word": "cherish",
+    "pos": "動詞",
+    "meaning": "を大切にする，を心に抱く",
+    "subMeanings": [
+      "大事に育てる",
+      "いとおしむ",
+      "（希望などを）胸に秘める"
+    ],
+    "phonetic": "/ˈtʃerɪʃ/",
+    "etymology": "古フランス語 cher（愛しい・高価な）に由来。charity（慈愛）と同根で、大切に守る感覚。",
+    "exampleEn": "People often cherish handwritten letters from loved ones far more than brief digital messages.",
+    "exampleJa": "人々は短いデジタルメッセージよりも、愛する人からの手書きの手紙をはるかに大切にするものだ。",
+    "confusables": "perish（滅びる・死ぬ）と綴り・響きが似ているため要注意。類義語に treasure（大事にする）。",
+    "themeTag": "感情・心理"
+  },
+  {
+    "id": 1811,
+    "part": 3,
+    "section": 19,
+    "word": "arouse",
+    "pos": "動詞",
+    "meaning": "を引き起こす，を目覚めさせる",
+    "subMeanings": [
+      "（感情・興味などを）かき立てる",
+      "呼び覚ます"
+    ],
+    "phonetic": "/əˈraʊz/",
+    "etymology": "a-（強意）+ rouse（起こす・刺激する）→ 眠っていた感情や意識を揺り起こすイメージ。",
+    "exampleEn": "The sudden resignation of the chief executive is likely to arouse suspicion among major investors.",
+    "exampleJa": "最高経営責任者の突然の辞任は、主要投資家たちの間に疑念を引き起こす可能性が高い。",
+    "confusables": "arise（生じる：自動詞）、raise（上げる：他動詞）、rouse（奮い立たせる）と自他・意味を整理。",
+    "themeTag": "感情・心理"
+  },
+  {
+    "id": 1812,
+    "part": 3,
+    "section": 19,
+    "word": "doom",
+    "pos": "動詞",
+    "meaning": "運命にある，を運命づける",
+    "subMeanings": [
+      "破滅の運命にある",
+      "（失敗などを）免れない"
+    ],
+    "phonetic": "/duːm/",
+    "etymology": "古英語 dōm（裁き・判決・運命）由来。kingdom の -dom と同源で、避けられない結末を表す。",
+    "exampleEn": "Without adequate funding and local support, the ambitious urban renewal project seemed doomed to fail.",
+    "exampleJa": "十分な資金と地域の支援がなければ、その野心的な都市再開発計画は失敗する運命にあるように思われた。",
+    "confusables": "destine（運命づける：良い運命にも使う）に対し、doomは通例受身形で悪い結末を表す。dome（ドーム）と綴り注意。",
+    "themeTag": "状態・性質"
+  },
+  {
+    "id": 1813,
+    "part": 3,
+    "section": 19,
+    "word": "mourn",
+    "pos": "動詞",
+    "meaning": "を悼む，を嘆く",
+    "subMeanings": [
+      "喪に服す",
+      "深く悲しむ"
+    ],
+    "phonetic": "/mɔːrn/",
+    "etymology": "古英語 murnan（悲しむ・思い悩む）由来。memory（記憶）と印欧祖語で同根。",
+    "exampleEn": "Thousands of citizens gathered outside the concert hall to mourn the loss of the beloved composer.",
+    "exampleJa": "数千人の市民が、愛された作曲家の逝去を悼むためにコンサートホールの外に集まった。",
+    "confusables": "grieve（≒ 深く悲しむ・悼む）が類義語。morning（朝）と mourning（喪・哀悼）は同音異義語で要注意。",
+    "themeTag": "感情・心理"
+  },
+  {
+    "id": 1814,
+    "part": 3,
+    "section": 19,
+    "word": "dread",
+    "pos": "動詞",
+    "meaning": "をひどく恐れる",
+    "subMeanings": [
+      "を恐れおののく",
+      "（これから起こることを）ひどく嫌がる"
+    ],
+    "phonetic": "/dred/",
+    "etymology": "古英語 ondrǣdan（恐れおののく）に由来。迫り来る悪い事態を思い描いてすくむ感覚。",
+    "exampleEn": "Many commuters dread the winter months when heavy snow frequently delays morning train services.",
+    "exampleJa": "多くの通勤客は、大雪によって朝の列車が頻繁に遅れる冬の時季をひどく恐れている。",
+    "confusables": "fear（恐れる）より切実な恐怖。thread（糸）、tread（踏む）と綴り注意。形容詞 dreadful（恐ろしい）。",
+    "themeTag": "感情・心理"
+  },
+  {
+    "id": 1815,
+    "part": 3,
+    "section": 19,
+    "word": "nourish",
+    "pos": "動詞",
+    "meaning": "に栄養を与える，をはぐくむ",
+    "subMeanings": [
+      "養う",
+      "（希望・感情などを）育てる"
+    ],
+    "phonetic": "/ˈnɜːrɪʃ/",
+    "etymology": "ラテン語 nutrire（養う・授乳する）由来。nurse（看護師）や nutrition（栄養）と同根。",
+    "exampleEn": "A balanced diet rich in vegetables and grains helps nourish growing children throughout their school years.",
+    "exampleJa": "野菜や穀物が豊富なバランスの良い食事は、学齢期を通じて成長期の子どもたちに栄養を与えるのに役立つ。",
+    "confusables": "flourish（繁栄する）と綴り・響き注意！類義語に nurture（養育する・育てる）。",
+    "themeTag": "健康・身体"
+  },
+  {
+    "id": 1816,
+    "part": 3,
+    "section": 19,
+    "word": "inject",
+    "pos": "動詞",
+    "meaning": "に注射する，を注入する",
+    "subMeanings": [
+      "を導入する",
+      "（資金・活気などを）注ぎ込む"
+    ],
+    "phonetic": "/ɪnˈdʒekt/",
+    "etymology": "in-（中へ）+ ject（投げる）→ 液体や新しい要素を中に押し込むイメージ。",
+    "exampleEn": "The government decided to inject public funds into rural clinics to improve emergency medical services.",
+    "exampleJa": "政府は救急医療サービスを改善するため、地方の診療所に公的資金を注入することを決定した。",
+    "confusables": "reject（拒絶する）、eject（追い出す）、project（投影する）など -ject 系の語と接頭辞で区別。",
+    "themeTag": "健康・身体"
+  },
+  {
+    "id": 1817,
+    "part": 3,
+    "section": 19,
+    "word": "swear",
+    "pos": "動詞",
+    "meaning": "をののしる，を誓う",
+    "subMeanings": [
+      "悪態をつく",
+      "断言する",
+      "宣誓する"
+    ],
+    "phonetic": "/swer/",
+    "etymology": "古英語 swerian（厳粛に答える・誓う）由来。answer（答える）の後半部と同源。",
+    "exampleEn": "Professional athletes are fined if they lose their temper and swear at referees during a match.",
+    "exampleJa": "プロの運動選手は、試合中に冷静さを失って審判をののしると罰金を科される。",
+    "confusables": "vow（≒ 誓う）、pledge（誓約する）が類義語。swear at（〜をののしる）と swear to（〜を誓う）の語法を区別。",
+    "themeTag": "伝達・言語"
+  },
+  {
+    "id": 1818,
+    "part": 3,
+    "section": 19,
+    "word": "bid",
+    "pos": "動詞",
+    "meaning": "の値をつける，を述べる",
+    "subMeanings": [
+      "入札する",
+      "（別れの挨拶などを）告げる",
+      "命じる"
+    ],
+    "phonetic": "/bɪd/",
+    "etymology": "古英語 biddan（求める・頼む）と bēodan（申し出る・告げる）の2語が融合して成立。",
+    "exampleEn": "Several international firms intend to bid for the contract to build the new high-speed railway.",
+    "exampleJa": "複数の国際企業が、新しい高速鉄道を建設する契約に入札する意向だ。",
+    "confusables": "forbid（禁じる）は同根。bid for / on（〜に入札する・値をつける）、bid farewell（別れを告げる）の表現が頻出。",
+    "themeTag": "経済・ビジネス"
+  },
+  {
+    "id": 1819,
+    "part": 3,
+    "section": 19,
+    "word": "corrupt",
+    "pos": "動詞",
+    "meaning": "を堕落させる，を買収する",
+    "subMeanings": [
+      "堕落する",
+      "腐敗させる",
+      "（データを）破損させる"
+    ],
+    "phonetic": "/kəˈrʌpt/",
+    "etymology": "cor-（完全に）+ rupt（壊す・破る）→ 道徳や秩序を完全に壊すイメージ。",
+    "exampleEn": "Historians often warn that unchecked political power can gradually corrupt even well-intentioned leaders.",
+    "exampleJa": "歴史家はしばしば、歯止めのない政治権力は善意ある指導者でさえ次第に堕落させうると警告する。",
+    "confusables": "disrupt（混乱させる）、erupt（噴火する）、abrupt（突然の）と同じ -rupt 系。形容詞「腐敗した」も重要。",
+    "themeTag": "社会・政治"
+  },
+  {
+    "id": 1820,
+    "part": 3,
+    "section": 19,
+    "word": "preoccupy",
+    "pos": "動詞",
+    "meaning": "の心を奪う，を夢中にさせる",
+    "subMeanings": [
+      "の頭をいっぱいにする",
+      "没頭させる"
+    ],
+    "phonetic": "/priˈɑːkjupaɪ/",
+    "etymology": "pre-（あらかじめ・先に）+ occupy（占領する）→ 意識をあらかじめ占領して離さない感覚。",
+    "exampleEn": "Concerns about rising tuition costs tend to preoccupy high school students preparing for university entrance exams.",
+    "exampleJa": "高騰する学費への懸念は、大学入試に備える高校生たちの心を奪いがちだ。",
+    "confusables": "occupy（占める・従事させる）、obsess（取りつく）と対比。be preoccupied with（〜のことで頭がいっぱいだ）が頻出。",
+    "themeTag": "感情・心理"
+  },
+  {
+    "id": 1821,
+    "part": 3,
+    "section": 19,
+    "word": "browse",
+    "pos": "動詞",
+    "meaning": "を拾い読みする，を閲覧する",
+    "subMeanings": [
+      "を見て歩く",
+      "（草木を）はむ",
+      "ざっと目を通す"
+    ],
+    "phonetic": "/braʊz/",
+    "etymology": "古フランス語 brost（若芽・若枝）由来。動物が若芽をあちこちつまみ食いする姿から転用。",
+    "exampleEn": "Readers can now browse thousands of digitized historical newspapers online from the comfort of their homes.",
+    "exampleJa": "読者は今や自宅にいながら、デジタル化された何千もの歴史的な新聞をオンラインで閲覧できる。",
+    "confusables": "bruise（あざ・打撲傷）と綴り・発音注意。browser（ブラウザー）の元になる動詞。",
+    "themeTag": "行動・創造"
+  },
+  {
+    "id": 1822,
+    "part": 3,
+    "section": 19,
+    "word": "compile",
+    "pos": "動詞",
+    "meaning": "を編集する，をまとめる",
+    "subMeanings": [
+      "編纂する",
+      "収集して作成する"
+    ],
+    "phonetic": "/kəmˈpaɪl/",
+    "etymology": "com-（一緒に）+ pile（積み上げる・集める）→ 資料を集めて一冊や一覧にまとめるイメージ。",
+    "exampleEn": "It took the research team five years to compile a comprehensive dictionary of endangered regional dialects.",
+    "exampleJa": "研究チームが絶滅の危機にある地域方言の包括的な辞典を編集するのに5年を要した。",
+    "confusables": "comply（従う：1826）と綴り超注意！edit（編集・校正する）は修正作業、compileは収集・編纂が核。",
+    "themeTag": "行動・創造"
+  },
+  {
+    "id": 1823,
+    "part": 3,
+    "section": 19,
+    "word": "allocate",
+    "pos": "動詞",
+    "meaning": "を割り当てる，分配する",
+    "subMeanings": [
+      "配分する",
+      "充当する"
+    ],
+    "phonetic": "/ˈæləkeɪt/",
+    "etymology": "al-（〜へ）+ locate（場所を定める）→ 資金や資源を所定の場所へ振り分けるイメージ。",
+    "exampleEn": "The municipal council voted to allocate additional funds to public libraries and elementary school classrooms.",
+    "exampleJa": "市議会は公共図書館と小学校の教室に追加予算を割り当てることを可決した。",
+    "confusables": "locate（位置させる・見つける）、allot（割り当てる：類義語）、distribute（配布する）と整理。",
+    "themeTag": "経済・ビジネス"
+  },
+  {
+    "id": 1824,
+    "part": 3,
+    "section": 19,
+    "word": "offset",
+    "pos": "動詞",
+    "meaning": "を相殺する，埋め合わせる",
+    "subMeanings": [
+      "帳消しにする",
+      "をオフセット印刷にする"
+    ],
+    "phonetic": "/ˈɔːfset/",
+    "etymology": "off（離れて・対抗して）+ set（置く）→ 片方の不利を別の要素で釣り合わせて打ち消す感覚。",
+    "exampleEn": "Some airlines allow passengers to plant trees to help offset the carbon emissions from their flights.",
+    "exampleJa": "航空会社の中には、フライトによる炭素排出量を相殺する助けとして乗客が植樹できる仕組みを設ける所もある。",
+    "confusables": "upset（動揺させる）、onset（始まり）と混同注意。類義語に compensate for（埋め合わせる）、counterbalance。",
+    "themeTag": "変化・増減"
+  },
+  {
+    "id": 1825,
+    "part": 3,
+    "section": 19,
+    "word": "restrain",
+    "pos": "動詞",
+    "meaning": "を制止する，を規制する",
+    "subMeanings": [
+      "を抑える",
+      "拘束する",
+      "自制する"
+    ],
+    "phonetic": "/rɪˈstreɪn/",
+    "etymology": "re-（後ろへ）+ strain（強く引く）→ 飛び出そうとするものを後ろへ引っ張って止めるイメージ。",
+    "exampleEn": "Security officers had to restrain the excited crowd from rushing onto the stadium field.",
+    "exampleJa": "警備員たちは興奮した観衆が競技場のフィールドに押し寄せるのを制止しなければならなかった。",
+    "confusables": "refrain（控える：自動詞 refrain from）、restrict（制限する）、retain（保持する）と綴り・語法を区別。",
+    "themeTag": "法律・ルール"
+  },
+  {
+    "id": 1826,
+    "part": 3,
+    "section": 19,
+    "word": "comply",
+    "pos": "動詞",
+    "meaning": "従う，応じる",
+    "subMeanings": [
+      "遵守する",
+      "受け入れる"
+    ],
+    "phonetic": "/kəmˈplaɪ/",
+    "etymology": "com-（完全に）+ ply（満たす）→ 規則や要請を過不足なく満たすイメージ。complete と同根。",
+    "exampleEn": "Every food manufacturer must comply with strict hygiene regulations before selling products to consumers.",
+    "exampleJa": "すべての食品メーカーは消費者に製品を販売する前に、厳格な衛生規則に従わなければならない。",
+    "confusables": "compile（編集する：1822）、imply（暗示する）、apply（適用する）と綴り注意。自動詞で comply with の形が定番。",
+    "themeTag": "法律・ルール"
+  },
+  {
+    "id": 1827,
+    "part": 3,
+    "section": 19,
+    "word": "expire",
+    "pos": "動詞",
+    "meaning": "期限が切れる",
+    "subMeanings": [
+      "満了する",
+      "失効する",
+      "息を引き取る"
+    ],
+    "phonetic": "/ɪkˈspaɪər/",
+    "etymology": "ex-（外へ）+ spire（息をする）→ 息を吐ききって終わるイメージから、有効期限切れへ。",
+    "exampleEn": "Travelers should check when their passports will expire at least six months before going abroad.",
+    "exampleJa": "旅行者は海外へ出かける少なくとも6か月前には、パスポートの期限がいつ切れるか確認すべきだ。",
+    "confusables": "inspire（鼓舞する）、aspire（熱望する）、perspire（汗をかく）など -spire（息）系の語群で整理。",
+    "themeTag": "時間・空間"
+  },
+  {
+    "id": 1828,
+    "part": 3,
+    "section": 19,
+    "word": "embark",
+    "pos": "動詞",
+    "meaning": "に乗り出す，乗船する",
+    "subMeanings": [
+      "搭乗する",
+      "着手する",
+      "（新たな事業などを）始める"
+    ],
+    "phonetic": "/ɪmˈbɑːrk/",
+    "etymology": "em-（中に）+ bark（小舟・船）→ 船に乗り込んで新しい航海へ出発するイメージ。",
+    "exampleEn": "After graduating from college, many young people embark on careers far away from their hometowns.",
+    "exampleJa": "大学を卒業した後、多くの若者が故郷から遠く離れた地で新たなキャリアに乗り出す。",
+    "confusables": "disembark（⇔ 下船する・降りる）。embark on（〜に乗り出す）の前置詞と、bark（ほえる・樹皮）との違いに注意。",
+    "themeTag": "移動・輸送"
+  },
+  {
+    "id": 1829,
+    "part": 3,
+    "section": 19,
+    "word": "flap",
+    "pos": "動詞",
+    "meaning": "パタパタ動く，羽ばたく",
+    "subMeanings": [
+      "をパタパタ動かす",
+      "はためく",
+      "ばたつく"
+    ],
+    "phonetic": "/flæp/",
+    "etymology": "布や翼が風を打つ音を表す中英語の擬音語に由来。名詞では「垂れぶた・フラップ」。",
+    "exampleEn": "Strong coastal winds made the colorful festival banners flap loudly along the main street.",
+    "exampleJa": "強い海風によって、大通り沿いの色とりどりの祭りの垂れ幕が大きな音を立ててパタパタ動いた。",
+    "confusables": "flutter（≒ 羽ばたく・ひらひら舞う）が類義語。flip（ひっくり返す）、slap（平手打ちする）と綴り注意。",
+    "themeTag": "行動・創造"
+  },
+  {
+    "id": 1830,
+    "part": 3,
+    "section": 19,
+    "word": "furnish",
+    "pos": "動詞",
+    "meaning": "に備えつける",
+    "subMeanings": [
+      "（部屋に家具を）備える",
+      "供給する",
+      "提供する"
+    ],
+    "phonetic": "/ˈfɜːrnɪʃ/",
+    "etymology": "古フランス語 furnir（整える・供給する）由来。furniture（家具）の元となった動詞。",
+    "exampleEn": "The university will furnish every dormitory room with a sturdy desk, a chair, and high-speed internet.",
+    "exampleJa": "大学はすべての寮室に丈夫な机と椅子、そして高速インターネットを備えつける予定だ。",
+    "confusables": "equip（備えつける）、supply（供給する）と同じく furnish 人・場所 with 物の語法をとる。burnish（磨く）と綴り注意。",
+    "themeTag": "資源・生活"
+  },
+  {
+    "id": 1831,
+    "part": 3,
+    "section": 19,
+    "word": "forge",
+    "pos": "動詞",
+    "meaning": "を偽造する，を築く",
+    "subMeanings": [
+      "を鍛造する",
+      "（関係・同盟などを）築き上げる",
+      "着実に進む"
+    ],
+    "phonetic": "/fɔːrdʒ/",
+    "etymology": "ラテン語 fabrica（鍛冶場・細工）由来。鉄を打って形作る意味から「築く」「偽造する」へ。",
+    "exampleEn": "Advanced holograms make it extremely difficult for criminals to forge modern passports and banknotes.",
+    "exampleJa": "高度なホログラム技術により、犯罪者が現代のパスポートや紙幣を偽造することは極めて難しくなっている。",
+    "confusables": "counterfeit（偽造する）、fabricate（でっち上げる：同根語）が類義語。forge ahead（着実に前進する）も重要。",
+    "themeTag": "行動・創造"
+  },
+  {
+    "id": 1832,
+    "part": 3,
+    "section": 19,
+    "word": "thrust",
+    "pos": "動詞",
+    "meaning": "を押しつける，を突き刺す",
+    "subMeanings": [
+      "押し進む",
+      "強く押し込む",
+      "（責任などを）無理やり負わせる"
+    ],
+    "phonetic": "/θrʌst/",
+    "etymology": "古ノルド語 þrýsta（強く押す・突く）由来。不規則変化は thrust-thrust-thrust で同形。",
+    "exampleEn": "Unexpected global crises often thrust inexperienced leaders into difficult diplomatic negotiations.",
+    "exampleJa": "予期せぬ国際危機は、経験の浅い指導者を困難な外交交渉の場へと押しやることがよくある。",
+    "confusables": "thirst（渇き：1870）と綴り超注意！trust（信頼する）とも1文字違い。類義語に shove（ぐいと押す）。",
+    "themeTag": "行動・創造"
+  },
+  {
+    "id": 1833,
+    "part": 3,
+    "section": 19,
+    "word": "dispatch",
+    "pos": "動詞",
+    "meaning": "を派遣する，を発送する",
+    "subMeanings": [
+      "を迅速に処理する",
+      "急派する"
+    ],
+    "phonetic": "/dɪˈspætʃ/",
+    "etymology": "イタリア語 dispacciare（束縛を解いて急がせる）由来。目的を持って急いで送り出す感覚。",
+    "exampleEn": "Local authorities immediately agreed to dispatch rescue teams and medical supplies to the flooded valley.",
+    "exampleJa": "地元当局は洪水に見舞われた谷間へ救助隊と医療物資を直ちに派遣することに同意した。",
+    "confusables": "detach（切り離す）と綴り注意。類義語に deploy（配置・展開する）、send out（送り出す）。",
+    "themeTag": "移動・輸送"
+  },
+  {
+    "id": 1834,
+    "part": 3,
+    "section": 19,
+    "word": "resent",
+    "pos": "動詞",
+    "meaning": "に憤慨する",
+    "subMeanings": [
+      "に腹を立てる",
+      "を恨む",
+      "不快に思う"
+    ],
+    "phonetic": "/rɪˈzent/",
+    "etymology": "re-（繰り返し・強く）+ sent（感じる）→ 受けた不当な扱いを根に持って強く感じるイメージ。",
+    "exampleEn": "Dedicated employees naturally resent being blamed for mistakes caused by poor management decisions.",
+    "exampleJa": "献身的な従業員たちは、杜撰な経営判断による失敗の責任を負わされることに当然ながら憤慨する。",
+    "confusables": "resemble（似ている）、consent（同意する）、recent（最近の）と綴り・発音注意。他動詞で目的語に動名詞をとる。",
+    "themeTag": "感情・心理"
+  },
+  {
+    "id": 1835,
+    "part": 3,
+    "section": 19,
+    "word": "reconcile",
+    "pos": "動詞",
+    "meaning": "を一致させる，を和解させる",
+    "subMeanings": [
+      "調和させる",
+      "調停する",
+      "甘受させる"
+    ],
+    "phonetic": "/ˈrekənsaɪl/",
+    "etymology": "re-（再び）+ concilium（会議・結びつき）→ 対立した二者や矛盾を再び結び合わせるイメージ。",
+    "exampleEn": "Policymakers struggle to reconcile rapid industrial development with the urgent need to protect wildlife habitats.",
+    "exampleJa": "政策立案者たちは、急速な産業開発と野生生物の生息地を守る緊急の必要性を一致させるのに苦心している。",
+    "confusables": "reconcile A with B（AをBと一致させる・調和させる）が最頻出。対義語に alienate（疎遠にする）。",
+    "themeTag": "人間関係・交流"
+  },
+  {
+    "id": 1836,
+    "part": 3,
+    "section": 19,
+    "word": "allege",
+    "pos": "動詞",
+    "meaning": "を主張する",
+    "subMeanings": [
+      "（証拠なしに）申し立てる",
+      "言い張る"
+    ],
+    "phonetic": "/əˈledʒ/",
+    "etymology": "古フランス語 alegier（法廷で申し立てる）に由来。まだ立証されていない主張を指すのが特徴。",
+    "exampleEn": "Consumer watchdogs allege that the software company collected private user information without clear consent.",
+    "exampleJa": "消費者監視団体は、そのソフトウェア会社が明確な同意なしに利用者の個人情報を収集したと主張している。",
+    "confusables": "claim（主張する）、assert（断言する）と対比。allege は報道・法廷で「（真偽未確定の）申し立てをする」ニュアンス。",
+    "themeTag": "伝達・言語"
+  },
+  {
+    "id": 1837,
+    "part": 3,
+    "section": 19,
+    "word": "oppress",
+    "pos": "動詞",
+    "meaning": "を抑圧する，を迫害する",
+    "subMeanings": [
+      "を圧迫する",
+      "を悩ませる",
+      "重苦しくさせる"
+    ],
+    "phonetic": "/əˈpres/",
+    "etymology": "op-（対抗して・下へ）+ press（押す）→ 権力や重圧で上から押さえつけるイメージ。",
+    "exampleEn": "Throughout history, authoritarian regimes have used strict censorship to oppress political critics and journalists.",
+    "exampleJa": "歴史を通じて、権威主義的な政権は政治的批判者やジャーナリストを抑圧するために厳しい検閲を用いてきた。",
+    "confusables": "suppress（鎮圧する・抑え込む）、depress（落胆させる・不景気にする）と -press 系の接頭辞で区別。",
+    "themeTag": "社会・政治"
+  },
+  {
+    "id": 1838,
+    "part": 3,
+    "section": 19,
+    "word": "expel",
+    "pos": "動詞",
+    "meaning": "を追放する，を吐き出す",
+    "subMeanings": [
+      "退学させる",
+      "除名する",
+      "排出する"
+    ],
+    "phonetic": "/ɪkˈspel/",
+    "etymology": "ex-（外へ）+ pel（押す・駆り立てる）→ 組織や体内から外へ追い出すイメージ。",
+    "exampleEn": "The school board decided to expel any student caught repeatedly bullying younger students.",
+    "exampleJa": "教育委員会は、年下の生徒へのいじめを繰り返したことが発覚した生徒を退学処分にすることを決めた。",
+    "confusables": "repel（撃退する）、compel（強いる）、impel（駆り立てる）など -pel（押す）系の語群でまとめて覚える。",
+    "themeTag": "社会・政治"
+  },
+  {
+    "id": 1839,
+    "part": 3,
+    "section": 19,
+    "word": "ascend",
+    "pos": "動詞",
+    "meaning": "を上がる，上昇する",
+    "subMeanings": [
+      "登る",
+      "（位・王位に）就く"
+    ],
+    "phonetic": "/əˈsend/",
+    "etymology": "a-（〜へ）+ scend（登る）→ 高い場所や地位へ向かって上がっていくイメージ。",
+    "exampleEn": "Experienced climbers prefer to ascend the steep northern ridge early in the morning before winds strengthen.",
+    "exampleJa": "熟練した登山家たちは、風が強まる前の早朝に急峻な北尾根を上がることを好む。",
+    "confusables": "descend（⇔ 1337 下降する・降りる）が対義語。assent（同意する）と同音異義語で綴り注意。",
+    "themeTag": "移動・輸送"
+  },
+  {
+    "id": 1840,
+    "part": 3,
+    "section": 19,
+    "word": "commence",
+    "pos": "動詞",
+    "meaning": "始まる，を開始する",
+    "subMeanings": [
+      "し始める",
+      "着手する"
+    ],
+    "phonetic": "/kəˈmens/",
+    "etymology": "com-（一緒に）+ ラテン語 initiare（始める）がフランス語経由で変化。やや硬い語。",
+    "exampleEn": "The official opening ceremony will commence promptly at nine o'clock in the main auditorium.",
+    "exampleJa": "公式の開会式は、大講堂にて9時ちょうどに開始される。",
+    "confusables": "begin や start より格式張った表現。cease（⇔ 止む・終える）、commencement（開始・米国の卒業式）と関連づける。",
+    "themeTag": "時間・空間"
+  },
+  {
+    "id": 1841,
+    "part": 3,
+    "section": 19,
+    "word": "advent",
+    "pos": "名詞",
+    "meaning": "出現，到来",
+    "subMeanings": [
+      "登場",
+      "誕生"
+    ],
+    "phonetic": "/ˈædvent/",
+    "etymology": "ad-（〜へ）+ vent（来る）→ 重要な時代・技術・人物がこちらへやって来ること。",
+    "exampleEn": "The advent of high-speed internet dramatically reshaped how students research topics and collaborate across borders.",
+    "exampleJa": "高速インターネットの到来は、学生がテーマを調べたり国境を越えて協働したりする方法を劇的に変えた。",
+    "confusables": "event（出来事）、adventure（冒険）、invent（発明する）と同根。通例 the advent of（〜の出現・到来）で用いる。",
+    "themeTag": "時間・空間"
+  },
+  {
+    "id": 1842,
+    "part": 3,
+    "section": 19,
+    "word": "reign",
+    "pos": "名詞",
+    "meaning": "治世，統治",
+    "subMeanings": [
+      "在位期間",
+      "支配"
+    ],
+    "phonetic": "/reɪn/",
+    "etymology": "ラテン語 regnum（王の支配）由来。reg-（導く・王）は regular や region と同根。g は黙字。",
+    "exampleEn": "Trade with overseas empires expanded rapidly during the peaceful forty-year reign of the queen.",
+    "exampleJa": "その女王の平和な40年間の治世の間に、海外の帝国との貿易は急速に拡大した。",
+    "confusables": "rain（雨）、rein（手綱）と同音異義語で要注意。動詞「君臨する・支配する」の用法も重要。",
+    "themeTag": "文化・歴史"
+  },
+  {
+    "id": 1843,
+    "part": 3,
+    "section": 19,
+    "word": "diplomacy",
+    "pos": "名詞",
+    "meaning": "外交，外交的手腕",
+    "subMeanings": [
+      "駆け引き",
+      "円滑な交渉術"
+    ],
+    "phonetic": "/dɪˈploʊməsi/",
+    "etymology": "ギリシャ語 diploma（二つ折りの公文書・信任状）に由来。公式文書を携えて行う国家間交渉。",
+    "exampleEn": "Patient diplomacy helped both neighboring nations resolve their border dispute without resorting to military force.",
+    "exampleJa": "粘り強い外交によって、隣り合う両国は軍事力に訴えることなく国境紛争を解決できた。",
+    "confusables": "democracy（民主主義）と混同注意。diplomat（外交官）、diplomatic（外交の・抜け目のない）と派生語を整理。",
+    "themeTag": "社会・政治"
+  },
+  {
+    "id": 1844,
+    "part": 3,
+    "section": 19,
+    "word": "embassy",
+    "pos": "名詞",
+    "meaning": "大使館，大使一行",
+    "subMeanings": [
+      "使節団",
+      "大使の職務"
+    ],
+    "phonetic": "/ˈembəsi/",
+    "etymology": "古フランス語 ambassade（使節の派遣）由来。ambassador（大使）と同じ語源から派生。",
+    "exampleEn": "If you lose your passport while traveling overseas, you should contact your country's nearest embassy immediately.",
+    "exampleJa": "海外旅行中にパスポートを紛失した場合は、直ちに最寄りの自国大使館に連絡すべきだ。",
+    "confusables": "ambassador（大使）、consulate（領事館）とセットで覚える。embassy は主に首都に置かれる外交拠点。",
+    "themeTag": "社会・政治"
+  },
+  {
+    "id": 1845,
+    "part": 3,
+    "section": 19,
+    "word": "exile",
+    "pos": "名詞",
+    "meaning": "亡命，追放",
+    "subMeanings": [
+      "亡命者",
+      "国外追放",
+      "流刑"
+    ],
+    "phonetic": "/ˈeksaɪl/",
+    "etymology": "ラテン語 exsilium（国外追放・放浪）。ex-（外へ）から故国を離れて暮らす境遇を表す。",
+    "exampleEn": "The renowned novelist spent more than two decades in political exile before finally returning home.",
+    "exampleJa": "その著名な小説家は、ついに帰国するまで20年以上を政治的亡命生活の中で過ごした。",
+    "confusables": "exit（出口）と混同注意。refugee（難民）、banishment（追放）と意味を比較。in exile（亡命中で）が定番表現。",
+    "themeTag": "社会・政治"
+  },
+  {
+    "id": 1846,
+    "part": 3,
+    "section": 19,
+    "word": "refuge",
+    "pos": "名詞",
+    "meaning": "避難，避難所",
+    "subMeanings": [
+      "保護",
+      "隠れ家",
+      "よりどころ"
+    ],
+    "phonetic": "/ˈrefjuːdʒ/",
+    "etymology": "re-（後ろへ）+ fuge（逃げる）→ 危険から逃れて身を隠す安全な場所。fugitive（逃亡者）と同根。",
+    "exampleEn": "Hikers caught in the sudden thunderstorm sought refuge inside a small wooden cabin near the trail.",
+    "exampleJa": "突然の雷雨に見舞われたハイカーたちは、登山道近くの小さな木造小屋の中に避難を求めた。",
+    "confusables": "refuse（断る・ごみ）と綴り・発音超注意！refugee（難民）、shelter（避難所）と関連づけて整理。",
+    "themeTag": "社会・政治"
+  },
+  {
+    "id": 1847,
+    "part": 3,
+    "section": 19,
+    "word": "plight",
+    "pos": "名詞",
+    "meaning": "窮状，悪い状態",
+    "subMeanings": [
+      "苦境",
+      "困窮",
+      "羽目"
+    ],
+    "phonetic": "/plaɪt/",
+    "etymology": "中英語 plit（折り目・状態）と古英語 pliht（危険）が混ざり、主に苦しい境遇を指す語に定着。",
+    "exampleEn": "The documentary drew international attention to the plight of small farmers affected by severe drought.",
+    "exampleJa": "そのドキュメンタリーは、深刻な干ばつの影響を受けた小規模農家の窮状に国際的な注目を集めた。",
+    "confusables": "predicament（＝ 窮状・苦境）、dilemma（ジレンマ）が類義語。flight（飛行）と1文字違いなので注意。",
+    "themeTag": "状態・性質"
+  },
+  {
+    "id": 1848,
+    "part": 3,
+    "section": 19,
+    "word": "solitude",
+    "pos": "名詞",
+    "meaning": "ひとりでいること，孤独",
+    "subMeanings": [
+      "寂寞",
+      "人里離れた静けさ"
+    ],
+    "phonetic": "/ˈsɑːlətuːd/",
+    "etymology": "sol-（ひとりの・単独の）+ -itude（状態）→ 周囲から離れて一人で過ごす状態。solo と同根。",
+    "exampleEn": "Many creative writers value quiet solitude because it allows them to concentrate without constant interruptions.",
+    "exampleJa": "多くの創作家は、絶え間ない邪魔を受けずに集中できるため、静かにひとりでいることを大切にする。",
+    "confusables": "solidarity（連帯・結束：真逆の意味なので超注意！）。loneliness（寂しさ）に対し solitude は肯定的な「一人の時間」にも使う。",
+    "themeTag": "感情・心理"
+  },
+  {
+    "id": 1849,
+    "part": 3,
+    "section": 19,
+    "word": "fallacy",
+    "pos": "名詞",
+    "meaning": "誤った考え，誤信",
+    "subMeanings": [
+      "錯誤",
+      "誤謬",
+      "論理の誤り"
+    ],
+    "phonetic": "/ˈfæləsi/",
+    "etymology": "ラテン語 fallere（欺く・誤らせる）由来。false（誤った）や fail（失敗する）と同根。",
+    "exampleEn": "It is a common fallacy to assume that longer working hours automatically lead to higher productivity.",
+    "exampleJa": "労働時間が長くなれば自動的に生産性が高まるとみなすのは、よくある誤った考えである。",
+    "confusables": "fantasy（空想）、illusion（錯覚）、misconception（誤解）と比較。論理学の「誤謬」を指す学術文脈で頻出。",
+    "themeTag": "論理・構造"
+  },
+  {
+    "id": 1850,
+    "part": 3,
+    "section": 19,
+    "word": "latitude",
+    "pos": "名詞",
+    "meaning": "緯度，許容範囲",
+    "subMeanings": [
+      "（行動・思想などの）自由裁量",
+      "広がり"
+    ],
+    "phonetic": "/ˈlætɪtuːd/",
+    "etymology": "ラテン語 latus（広い）+ -itude（状態）→ 地球の横幅（緯度）と、行動の幅（自由度）。",
+    "exampleEn": "Regions located at a high latitude experience remarkably long daylight hours during the summer months.",
+    "exampleJa": "高緯度に位置する地域では、夏の数か月間に日照時間が著しく長くなる。",
+    "confusables": "longitude（経度）、altitude（高度）、attitude（態度）の -tude 4語は入試超頻出の混同セット！",
+    "themeTag": "時間・空間"
+  },
+  {
+    "id": 1851,
+    "part": 3,
+    "section": 19,
+    "word": "eclipse",
+    "pos": "名詞",
+    "meaning": "食，失墜",
+    "subMeanings": [
+      "日食",
+      "月食",
+      "（名声・勢力などの）衰え"
+    ],
+    "phonetic": "/ɪˈklɪps/",
+    "etymology": "ギリシャ語 ekleipsis（離れ去ること・姿を消すこと）由来。太陽や月が一時的に隠れる現象。",
+    "exampleEn": "Thousands of astronomy enthusiasts traveled south to observe the total solar eclipse with protective glasses.",
+    "exampleJa": "何千人もの天文愛好家が、保護メガネを使って皆既日食を観察するため南方へ旅した。",
+    "confusables": "ellipse（楕円）と綴り超注意！動詞「〜の光を奪う・〜をしのぐ」の用法も入試長文でよく出る。",
+    "themeTag": "科学・技術"
+  },
+  {
+    "id": 1852,
+    "part": 3,
+    "section": 19,
+    "word": "basin",
+    "pos": "名詞",
+    "meaning": "流域，盆地",
+    "subMeanings": [
+      "海盆",
+      "洗面器",
+      "洗面台"
+    ],
+    "phonetic": "/ˈbeɪsn/",
+    "etymology": "後期ラテン語 baccinum（水鉢・たらい）由来。くぼんで水がたまる形から地形の「盆地・流域」へ。",
+    "exampleEn": "The vast river basin supports rich agricultural lands and supplies fresh water to millions of residents.",
+    "exampleJa": "その広大な河川流域は豊かな農地を支え、何百万人もの住民に淡水を供給している。",
+    "confusables": "basic（基本的な）と綴り注意。river basin（河川流域）、Pacific Basin（環太平洋地域）のコロケーションが頻出。",
+    "themeTag": "自然・環境"
+  },
+  {
+    "id": 1853,
+    "part": 3,
+    "section": 19,
+    "word": "erosion",
+    "pos": "名詞",
+    "meaning": "浸食，衰退",
+    "subMeanings": [
+      "風化",
+      "むしばみ",
+      "（信頼・権利などの）損なわれ"
+    ],
+    "phonetic": "/ɪˈroʊʒn/",
+    "etymology": "e-（外へ）+ rodere（かじる・削る）→ 水や風が岩や土を少しずつ削り取るイメージ。rodent と同根。",
+    "exampleEn": "Planting native trees along steep hillsides is an effective way to prevent severe soil erosion.",
+    "exampleJa": "急な山の斜面に在来種の木を植えることは、深刻な土壌浸食を防ぐ効果的な方法である。",
+    "confusables": "corrosion（金属の腐食）、eruption（噴火）と綴り・意味を区別。動詞 erode（浸食する）とセットで覚える。",
+    "themeTag": "自然・環境"
+  },
+  {
+    "id": 1854,
+    "part": 3,
+    "section": 19,
+    "word": "archaeology",
+    "pos": "名詞",
+    "meaning": "考古学",
+    "subMeanings": [
+      "遺跡研究",
+      "古代遺物学"
+    ],
+    "phonetic": "/ˌɑːrkiˈɑːlədʒi/",
+    "etymology": "ギリシャ語 arkhaios（古代の）+ -logy（学問）→ 古代の遺物や遺跡を研究する学問。",
+    "exampleEn": "Advances in satellite imaging have revolutionized modern archaeology by revealing buried ruins beneath dense forests.",
+    "exampleJa": "衛星画像技術の進歩は、深い森林の下に埋もれた遺跡を明らかにすることで現代考古学に革命をもたらした。",
+    "confusables": "anthropology（人類学）、geology（地質学）、paleontology（古生物学）など -logy 系学問名と整理。米国では archeology とも綴る。",
+    "themeTag": "教育・学問"
+  },
+  {
+    "id": 1855,
+    "part": 3,
+    "section": 19,
+    "word": "errand",
+    "pos": "名詞",
+    "meaning": "使い，用件",
+    "subMeanings": [
+      "使い走り",
+      "ちょっとした用事",
+      "お使い"
+    ],
+    "phonetic": "/ˈerənd/",
+    "etymology": "古英語 ǣrende（伝言・使命）由来。元は使者が運ぶ用件を指し、日常の「お使い」の意味へ。",
+    "exampleEn": "Before returning home from the office, she stopped by the post office to run a quick errand.",
+    "exampleJa": "職場から帰宅する前に、彼女はちょっとした用事を済ませるため郵便局に立ち寄った。",
+    "confusables": "error（誤り）とは無関係で綴り注意！run an errand（お使いをする・用事を済ませる）の定型表現で覚える。",
+    "themeTag": "資源・生活"
+  },
+  {
+    "id": 1856,
+    "part": 3,
+    "section": 19,
+    "word": "mercy",
+    "pos": "名詞",
+    "meaning": "慈悲，情け",
+    "subMeanings": [
+      "寛容",
+      "幸運",
+      "ありがたいこと"
+    ],
+    "phonetic": "/ˈmɜːrsi/",
+    "etymology": "ラテン語 merces（報酬・恩恵）がキリスト教ラテン語で「神の慈悲」の意となり定着。",
+    "exampleEn": "Small coastal villages were completely at the mercy of the powerful typhoon approaching from the south.",
+    "exampleJa": "沿岸部の小さな村々は、南から接近する強力な台風のなすがままになっていた。",
+    "confusables": "mercury（水銀・水星）と綴り注意。at the mercy of（〜のなすがままに）、have mercy on（〜に慈悲をかける）が頻出熟語。",
+    "themeTag": "感情・心理"
+  },
+  {
+    "id": 1857,
+    "part": 3,
+    "section": 19,
+    "word": "rhetoric",
+    "pos": "名詞",
+    "meaning": "修辞，美辞麗句",
+    "subMeanings": [
+      "修辞法",
+      "弁論術",
+      "大げさな物言い"
+    ],
+    "phonetic": "/ˈretərɪk/",
+    "etymology": "ギリシャ語 rhētorikē（弁論家の技術）に由来。説得力を高める言葉の技術、転じて空疎な美辞麗句。",
+    "exampleEn": "Voters often grow skeptical of empty campaign rhetoric and demand concrete plans for economic recovery.",
+    "exampleJa": "有権者はしばしば中身のない選挙の美辞麗句に懐疑的になり、経済回復に向けた具体的な計画を求める。",
+    "confusables": "eloquence（雄弁）、oratory（演説術）と対比。rhetorical question（修辞疑問・反語）も重要表現。",
+    "themeTag": "伝達・言語"
+  },
+  {
+    "id": 1858,
+    "part": 3,
+    "section": 19,
+    "word": "verse",
+    "pos": "名詞",
+    "meaning": "韻文，詩",
+    "subMeanings": [
+      "詩行",
+      "詩節",
+      "（聖書の）節"
+    ],
+    "phonetic": "/vɜːrs/",
+    "etymology": "ラテン語 versus（鋤の折り返し・一行）由来。行末で折り返して韻律を刻む文章形式から。",
+    "exampleEn": "Classical Japanese literature includes both elegant courtly verse and lively essays describing everyday life.",
+    "exampleJa": "日本古典文学には、優雅な宮廷の韻文と日常生活を描写した生き生きとした随筆の両方が含まれる。",
+    "confusables": "prose（⇔ 散文）との対比が最重要！versus（〜対）や reverse（逆）とも同根で綴り注意。",
+    "themeTag": "文化・歴史"
+  },
+  {
+    "id": 1859,
+    "part": 3,
+    "section": 19,
+    "word": "congestion",
+    "pos": "名詞",
+    "meaning": "混雑",
+    "subMeanings": [
+      "交通渋滞",
+      "密集",
+      "（鼻などの）詰まり・充血"
+    ],
+    "phonetic": "/kənˈdʒestʃən/",
+    "etymology": "con-（一緒に）+ gest（運ぶ・集める）→ 車や人や血液が一か所に集まり過ぎて詰まるイメージ。",
+    "exampleEn": "Expanding affordable subway lines is widely viewed as the best solution to severe urban traffic congestion.",
+    "exampleJa": "手頃な運賃の地下鉄路線を拡充することは、深刻な都市の交通混雑に対する最善の解決策と広くみなされている。",
+    "confusables": "digestion（消化）、suggestion（提案）と -gestion の綴り・意味を区別。形容詞 congested（混雑した）。",
+    "themeTag": "移動・輸送"
+  },
+  {
+    "id": 1860,
+    "part": 3,
+    "section": 19,
+    "word": "sewage",
+    "pos": "名詞",
+    "meaning": "下水",
+    "subMeanings": [
+      "汚水",
+      "下水汚物",
+      "排水"
+    ],
+    "phonetic": "/ˈsuːɪdʒ/",
+    "etymology": "sewer（下水管：古フランス語「水を流す溝」）+ -age（集合）→ 下水管を流れる汚水全体。",
+    "exampleEn": "Modern treatment facilities purify household sewage before releasing clean water back into local rivers.",
+    "exampleJa": "現代の処理施設は、きれいな水を地元の川へ戻す前に家庭の下水を浄化する。",
+    "confusables": "sewer（下水管・下水道）との違いに注意。sew（縫う：/soʊ/）とは語源も発音も異なるので混同厳禁！",
+    "themeTag": "自然・環境"
+  },
+  {
+    "id": 1861,
+    "part": 3,
+    "section": 19,
+    "word": "complement",
+    "pos": "名詞",
+    "meaning": "補完物，補足",
+    "subMeanings": [
+      "（文法の）補語",
+      "引き立てるもの",
+      "定員"
+    ],
+    "phonetic": "/ˈkɑːmplɪmənt/",
+    "etymology": "com-（完全に）+ ple（満たす）+ -ment → 足りない部分を満たして完全にするもの。complete と同根。",
+    "exampleEn": "Hands-on laboratory workshops serve as an ideal complement to theoretical lectures in introductory physics courses.",
+    "exampleJa": "実践的な実験ワークショップは、入門物理学の講義における理論的授業の理想的な補完物として機能する。",
+    "confusables": "compliment（褒め言葉・賛辞：i と e の1文字違いで超頻出混同！）。complement to（〜の補完物）、supplement（追加・補足）も整理。",
+    "themeTag": "論理・構造"
+  },
+  {
+    "id": 1862,
+    "part": 3,
+    "section": 19,
+    "word": "subsidy",
+    "pos": "名詞",
+    "meaning": "補助金，報奨金",
+    "subMeanings": [
+      "助成金",
+      "給付金"
+    ],
+    "phonetic": "/ˈsʌbsədi/",
+    "etymology": "sub-（下に・後ろに）+ sid（座る）→ 後方に控えて下から支える援軍、転じて財政支援・補助金。",
+    "exampleEn": "Many households installed rooftop solar panels after the regional government offered a generous financial subsidy.",
+    "exampleJa": "地方自治体が手厚い補助金を提供した後、多くの家庭が屋根に太陽光パネルを設置した。",
+    "confusables": "subside（収まる・沈下する）と綴り注意。類義語に grant（助成金）、動詞 subsidize（〜に補助金を出す）。",
+    "themeTag": "経済・ビジネス"
+  },
+  {
+    "id": 1863,
+    "part": 3,
+    "section": 19,
+    "word": "mortgage",
+    "pos": "名詞",
+    "meaning": "住宅ローン，抵当",
+    "subMeanings": [
+      "抵当権",
+      "不動産担保貸付"
+    ],
+    "phonetic": "/ˈmɔːrɡɪdʒ/",
+    "etymology": "古フランス語 mort（死）+ gage（抵当）→ 返済完了または不履行で効力が「死ぬ」担保契約。t は黙字。",
+    "exampleEn": "Rising interest rates have made it harder for young couples to afford a thirty-year home mortgage.",
+    "exampleJa": "金利の上昇により、若い夫婦が30年の住宅ローンを返済していくことがより難しくなっている。",
+    "confusables": "発音に注意（t を読まない /ˈmɔːrɡɪdʒ/）。loan（貸付金全般）、mortal（致命的な：同根）と区別。",
+    "themeTag": "経済・ビジネス"
+  },
+  {
+    "id": 1864,
+    "part": 3,
+    "section": 19,
+    "word": "attorney",
+    "pos": "名詞",
+    "meaning": "弁護士，代理人",
+    "subMeanings": [
+      "法務代理人",
+      "検察官"
+    ],
+    "phonetic": "/əˈtɜːrni/",
+    "etymology": "古フランス語 atorner（仕事を委任する・向きを変える）由来。法的権限を委ねられた代理人。",
+    "exampleEn": "The defendant consulted an experienced defense attorney before making any formal statement to investigators.",
+    "exampleJa": "被告人は捜査官に対して正式な供述を行う前に、経験豊富な弁護人に相談した。",
+    "confusables": "lawyer（弁護士一般）より米国で正式な響き。英国では solicitor（事務弁護士）・barrister（法廷弁護士）と使い分ける。",
+    "themeTag": "法律・ルール"
+  },
+  {
+    "id": 1865,
+    "part": 3,
+    "section": 19,
+    "word": "outfit",
+    "pos": "名詞",
+    "meaning": "衣装一式，装備一式",
+    "subMeanings": [
+      "道具一式",
+      "組織",
+      "一団"
+    ],
+    "phonetic": "/ˈaʊtfɪt/",
+    "etymology": "out（外へ・完全に）+ fit（整える）→ 外出や活動のために一通りそろえた衣服や道具。",
+    "exampleEn": "She carefully chose a formal outfit suitable for her first job interview at a publishing house.",
+    "exampleJa": "彼女は出版社での初めての就職面接にふさわしい礼装一式を慎重に選んだ。",
+    "confusables": "outcome（結果）、outlet（出口・直売店）と out- 複合語を区別。costume（舞台衣装・民族衣装）と対比。",
+    "themeTag": "資源・生活"
+  },
+  {
+    "id": 1866,
+    "part": 3,
+    "section": 19,
+    "word": "bulk",
+    "pos": "名詞",
+    "meaning": "大半，大きさ",
+    "subMeanings": [
+      "大部分",
+      "大量",
+      "かさ"
+    ],
+    "phonetic": "/bʌlk/",
+    "etymology": "古ノルド語 bulki（船荷の積み荷・塊）に由来。どっしりとした量や大部分を表す。",
+    "exampleEn": "The bulk of the charity's annual budget goes directly toward providing clean drinking water to rural schools.",
+    "exampleJa": "その慈善団体の年間予算の大半は、農村部の学校に清潔な飲料水を提供することに直接充てられる。",
+    "confusables": "the bulk of（〜の大半）、in bulk（大量に・ばら積みで）が超頻出。類義語に majority（大多数）、mass（塊）。",
+    "themeTag": "状態・性質"
+  },
+  {
+    "id": 1867,
+    "part": 3,
+    "section": 19,
+    "word": "reunion",
+    "pos": "名詞",
+    "meaning": "再会，再結合",
+    "subMeanings": [
+      "再会の集い",
+      "同窓会",
+      "家族の集まり"
+    ],
+    "phonetic": "/riːˈjuːnjən/",
+    "etymology": "re-（再び）+ union（結合・一つになること）→ 離れていた人々や組織が再び一つに集まること。",
+    "exampleEn": "More than eighty former classmates traveled back to their hometown for the tenth-anniversary high school reunion.",
+    "exampleJa": "80人以上の元同級生が、卒業10周年の高校同窓会のために故郷へ戻ってきた。",
+    "confusables": "union（組合・統合）、reunite（再会する・再統一する）と派生語をセットで整理。",
+    "themeTag": "人間関係・交流"
+  },
+  {
+    "id": 1868,
+    "part": 3,
+    "section": 19,
+    "word": "synthesis",
+    "pos": "名詞",
+    "meaning": "合成，総合",
+    "subMeanings": [
+      "統合",
+      "化学合成"
+    ],
+    "phonetic": "/ˈsɪnθəsɪs/",
+    "etymology": "ギリシャ語 syn-（共に）+ thesis（置くこと）→ バラバラの要素を一緒に置いて一つにまとめること。",
+    "exampleEn": "Her award-winning architectural design represents a graceful synthesis of traditional woodwork and modern glass structures.",
+    "exampleJa": "受賞した彼女の建築デザインは、伝統的な木工技術と現代的なガラス構造の優雅な統合を体現している。",
+    "confusables": "analysis（⇔ 363 分析）との対比が超重要！複数形は syntheses。photosynthesis（光合成）、synthetic（合成の）も関連語。",
+    "themeTag": "論理・構造"
+  },
+  {
+    "id": 1869,
+    "part": 3,
+    "section": 19,
+    "word": "mold",
+    "pos": "名詞",
+    "meaning": "鋳型，かび",
+    "subMeanings": [
+      "鋳物",
+      "性格",
+      "型"
+    ],
+    "phonetic": "/moʊld/",
+    "etymology": "「型」はラテン語 modulus（尺度）由来、「かび」は中英語 moulen（かびる）由来で同形異語。",
+    "exampleEn": "Without proper ventilation, damp basement walls can quickly develop green mold during the rainy season.",
+    "exampleJa": "適切な換気がなければ、湿気の多い地下室の壁には梅雨の時期にすぐ緑色のかびが生えることがある。",
+    "confusables": "英国綴りは mould。mild（穏やかな）、fold（折る）と綴り注意。動詞「〜を形作る・形成する」も重要。",
+    "themeTag": "状態・性質"
+  },
+  {
+    "id": 1870,
+    "part": 3,
+    "section": 19,
+    "word": "thirst",
+    "pos": "名詞",
+    "meaning": "渇き，渇望",
+    "subMeanings": [
+      "のどの渇き",
+      "強い欲求",
+      "熱望"
+    ],
+    "phonetic": "/θɜːrst/",
+    "etymology": "古英語 þurst（乾き・渇望）に由来。水だけでなく知識や成功を切に求める気持ちにも用いる。",
+    "exampleEn": "Even after retiring from teaching, the professor never lost his deep thirst for scientific discovery.",
+    "exampleJa": "教職を引退した後でさえ、その教授は科学的発見に対する深い渇望を決して失わなかった。",
+    "confusables": "thrust（押しつける：1832）と綴り超注意！thirst for（〜への渇望）、quench one's thirst（渇きを癒やす）が定番。",
+    "themeTag": "健康・身体"
+  },
+  {
+    "id": 1871,
+    "part": 3,
+    "section": 19,
+    "word": "greed",
+    "pos": "名詞",
+    "meaning": "強欲",
+    "subMeanings": [
+      "貪欲",
+      "欲張り",
+      "飽くなき欲望"
+    ],
+    "phonetic": "/ɡriːd/",
+    "etymology": "形容詞 greedy（古英語 grǣdig「飢えた・欲張りな」）からの逆成によって生まれた名詞。",
+    "exampleEn": "Economists warned that short-sighted corporate greed could destabilize the entire global banking system.",
+    "exampleJa": "経済学者たちは、近視眼的な企業の強欲が世界の銀行システム全体を不安定にしかねないと警告した。",
+    "confusables": "breed（繁殖させる）、creed（信条）と綴り注意。対義語に generosity（寛大さ）、形容詞 greedy（強欲な）。",
+    "themeTag": "感情・心理"
+  },
+  {
+    "id": 1872,
+    "part": 3,
+    "section": 19,
+    "word": "bribe",
+    "pos": "名詞",
+    "meaning": "賄賂",
+    "subMeanings": [
+      "わいろ",
+      "買収金",
+      "袖の下"
+    ],
+    "phonetic": "/braɪb/",
+    "etymology": "古フランス語 bribe（乞食に与えるパン切れ）由来。見返りを狙ってこっそり渡す金品の意味へ変化。",
+    "exampleEn": "The public official was immediately dismissed after investigators discovered he had accepted an illegal bribe.",
+    "exampleJa": "その公務員は違法な賄賂を受け取っていたことを捜査官が突き止めた後、直ちに罷免された。",
+    "confusables": "bride（花嫁：bとdの超頻出混同！）、tribe（部族）と綴り注意。動詞「〜に賄賂を贈る」、bribery（贈収賄）。",
+    "themeTag": "法律・ルール"
+  },
+  {
+    "id": 1873,
+    "part": 3,
+    "section": 19,
+    "word": "contempt",
+    "pos": "名詞",
+    "meaning": "軽蔑，恥辱",
+    "subMeanings": [
+      "侮蔑",
+      "さげすみ",
+      "（法廷などへの）侮辱"
+    ],
+    "phonetic": "/kənˈtempt/",
+    "etymology": "con-（完全に）+ ラテン語 temnere（見下す）→ 価値のないものとして完全に見下す感情。",
+    "exampleEn": "Citizens expressed open contempt for politicians who broke their campaign promises immediately after the election.",
+    "exampleJa": "市民たちは選挙直後に公約を破った政治家に対し、あからさまな軽蔑を表明した。",
+    "confusables": "content（内容・満足した）、attempt（試み）と綴り超注意！対義語に respect（尊敬）、動詞は despise（軽蔑する）。",
+    "themeTag": "感情・心理"
+  },
+  {
+    "id": 1874,
+    "part": 3,
+    "section": 19,
+    "word": "texture",
+    "pos": "名詞",
+    "meaning": "感触，手触り",
+    "subMeanings": [
+      "質感",
+      "本質",
+      "（布の）織り方・きめ"
+    ],
+    "phonetic": "/ˈtekstʃər/",
+    "etymology": "ラテン語 texere（織る）+ -ure（結果）→ 糸を織り上げた布の肌触りから、物全般の質感へ。",
+    "exampleEn": "Skilled chefs pay close attention to both flavor and texture when creating traditional seasonal dishes.",
+    "exampleJa": "熟練した料理人たちは、伝統的な季節料理を作る際に味と食感の両方に細心の注意を払う。",
+    "confusables": "textile（織物・繊維）、text（本文）、context（文脈）と同根。structure（構造）との違いにも注意。",
+    "themeTag": "状態・性質"
+  },
+  {
+    "id": 1875,
+    "part": 3,
+    "section": 19,
+    "word": "orphan",
+    "pos": "名詞",
+    "meaning": "孤児",
+    "subMeanings": [
+      "みなしご",
+      "両親を亡くした子ども"
+    ],
+    "phonetic": "/ˈɔːrfən/",
+    "etymology": "ギリシャ語 orphanos（両親を奪われた・身寄りのない）に由来。孤児院は orphanage。",
+    "exampleEn": "Many nineteenth-century novels portray a determined young orphan who overcomes hardship through kindness and courage.",
+    "exampleJa": "19世紀の多くの小説は、優しさと勇気によって苦難を乗り越える強い意志を持った若い孤児を描いている。",
+    "confusables": "organ（器官・臓器）と1文字違いなので注意。orphanage（孤児院・児童養護施設）も頻出派生語。",
+    "themeTag": "人間関係・交流"
+  },
+  {
+    "id": 1876,
+    "part": 3,
+    "section": 19,
+    "word": "harassment",
+    "pos": "名詞",
+    "meaning": "嫌がらせ，ハラスメント",
+    "subMeanings": [
+      "執拗な妨害",
+      "悩ますこと"
+    ],
+    "phonetic": "/həˈræsmənt/",
+    "etymology": "動詞 harass（古フランス語 harer「犬をけしかける」が語源説）+ -ment → 執拗に苦しめる行為。",
+    "exampleEn": "Companies are increasingly establishing confidential hotlines to prevent workplace harassment and protect employee well-being.",
+    "exampleJa": "企業は職場での嫌がらせを防ぎ従業員の心身の健康を守るため、秘密厳守の相談窓口をますます整備している。",
+    "confusables": "embarrassment（困惑・恥ずかしさ）と綴り・発音注意。r は1つ、s は2つ（harass）という綴りミスに警戒。",
+    "themeTag": "人間関係・交流"
+  },
+  {
+    "id": 1877,
+    "part": 3,
+    "section": 19,
+    "word": "hay",
+    "pos": "名詞",
+    "meaning": "干し草",
+    "subMeanings": [
+      "乾草",
+      "飼料用の干した牧草"
+    ],
+    "phonetic": "/heɪ/",
+    "etymology": "古英語 hēg（刈り取って干した草）に由来。hew（切り倒す）と同源。",
+    "exampleEn": "Farmers store large bundles of dry hay in wooden barns to feed cattle during snowy winters.",
+    "exampleJa": "農家たちは雪の多い冬に牛へ与えるため、乾いた干し草の大きな束を木造の納屋に蓄える。",
+    "confusables": "straw（麦わら：穀物の茎）に対し hay は家畜飼料の牧草。hay fever（花粉症）は入試頻出表現！",
+    "themeTag": "自然・環境"
+  },
+  {
+    "id": 1878,
+    "part": 3,
+    "section": 19,
+    "word": "doctrine",
+    "pos": "名詞",
+    "meaning": "教義，主義",
+    "subMeanings": [
+      "学説",
+      "（政策上の）基本方針",
+      "信条"
+    ],
+    "phonetic": "/ˈdɑːktrɪn/",
+    "etymology": "ラテン語 docere（教える）由来。doctor（博士・医師）や document（文書）と同根。",
+    "exampleEn": "The newly announced foreign policy doctrine emphasized peaceful economic cooperation rather than military alliances.",
+    "exampleJa": "新たに発表された外交政策の主義は、軍事同盟よりも平和的な経済協力を重視するものだった。",
+    "confusables": "dogma（独断的教義）、principle（原理・原則）と対比。Monroe Doctrine（モンロー主義）など歴史用語でも頻出。",
+    "themeTag": "文化・歴史"
+  },
+  {
+    "id": 1879,
+    "part": 3,
+    "section": 19,
+    "word": "holistic",
+    "pos": "形容詞",
+    "meaning": "全体論の，ホリスティックの",
+    "subMeanings": [
+      "包括的な",
+      "心身全体の",
+      "全体として捉える"
+    ],
+    "phonetic": "/hoʊˈlɪstɪk/",
+    "etymology": "ギリシャ語 holos（全体）+ -istic → 部分ではなく全体のつながりとして捉える姿勢。whole と同源。",
+    "exampleEn": "Modern clinics increasingly adopt a holistic approach that considers both mental stress and physical symptoms.",
+    "exampleJa": "現代の診療所では、精神的ストレスと身体的症状の双方を考慮する全体論的なアプローチがますます採用されている。",
+    "confusables": "hostile（敵対的な）と綴り超注意！comprehensive（包括的な）が類義語、analytic（分析的な）と対比。",
+    "themeTag": "論理・構造"
+  },
+  {
+    "id": 1880,
+    "part": 3,
+    "section": 19,
+    "word": "liable",
+    "pos": "形容詞",
+    "meaning": "しがちな，責任がある",
+    "subMeanings": [
+      "を受けやすい",
+      "法的責任を負う",
+      "起こりやすい"
+    ],
+    "phonetic": "/ˈlaɪəbl/",
+    "etymology": "古フランス語 lier（縛る・結びつける）+ -able → 法的義務や悪い傾向に縛られている感覚。",
+    "exampleEn": "Without regular safety inspections, aging wooden bridges are liable to suffer dangerous structural failure.",
+    "exampleJa": "定期的な安全点検を行わなければ、老朽化した木造橋は危険な構造的破損を受けやすい。",
+    "confusables": "reliable（信頼できる）と綴り注意！be liable to do（〜しがちだ）、be liable for（〜に法的責任がある）の語法を区別。",
+    "themeTag": "法律・ルール"
+  },
+  {
+    "id": 1881,
+    "part": 3,
+    "section": 19,
+    "word": "earnest",
+    "pos": "形容詞",
+    "meaning": "まじめな，熱心な",
+    "subMeanings": [
+      "真剣な",
+      "本気の",
+      "誠実な"
+    ],
+    "phonetic": "/ˈɜːrnɪst/",
+    "etymology": "古英語 eornost（真剣さ・熱意）に由来。名声や冗談ではなく本気で取り組む姿勢。",
+    "exampleEn": "Despite his modest speaking style, the young candidate made an earnest appeal for fair educational opportunities.",
+    "exampleJa": "控えめな話しぶりにもかかわらず、その若い候補者は公正な教育機会を求める真剣な訴えを行った。",
+    "confusables": "honest（正直な）と響き・意味が近いが、earnest は「真剣・熱心」が核。in earnest（本気で・本格的に）が超頻出熟語。",
+    "themeTag": "評価・価値"
+  },
+  {
+    "id": 1882,
+    "part": 3,
+    "section": 19,
+    "word": "intelligible",
+    "pos": "形容詞",
+    "meaning": "理解できる",
+    "subMeanings": [
+      "分かりやすい",
+      "明瞭な",
+      "聞き取れる"
+    ],
+    "phonetic": "/ɪnˈtelɪdʒəbl/",
+    "etymology": "intellect（知性）+ -ible（〜できる）→ 知性によって容易に理解しうる、という意味。",
+    "exampleEn": "Good science journalists translate complex research papers into intelligible articles for the general public.",
+    "exampleJa": "優れた科学ジャーナリストは、難解な研究論文を一般読者にも理解できる記事へと書き換える。",
+    "confusables": "intelligent（知的な・頭のよい）との混同は入試の超定番ひっかけ！類義語に comprehensible（理解できる）。",
+    "themeTag": "伝達・言語"
+  },
+  {
+    "id": 1883,
+    "part": 3,
+    "section": 19,
+    "word": "abrupt",
+    "pos": "形容詞",
+    "meaning": "突然の",
+    "subMeanings": [
+      "不意の",
+      "ぶっきらぼうな",
+      "険しい"
+    ],
+    "phonetic": "/əˈbrʌpt/",
+    "etymology": "ab-（離れて）+ rupt（壊す・断ち切る）→ 流れがぷつりと途切れるように急に起こるイメージ。",
+    "exampleEn": "The abrupt cancellation of the regional train service left hundreds of commuters stranded at the station.",
+    "exampleJa": "地方列車の突然の運休により、何百人もの通勤客が駅に取り残された。",
+    "confusables": "sudden（≒ 突然の）が類義語、gradual（⇔ 緩やかな）が対義語。corrupt（1819）・disrupt など -rupt 系と同根。",
+    "themeTag": "時間・空間"
+  },
+  {
+    "id": 1884,
+    "part": 3,
+    "section": 19,
+    "word": "reckless",
+    "pos": "形容詞",
+    "meaning": "無謀な，顧みない",
+    "subMeanings": [
+      "向こう見ずな",
+      "軽率な",
+      "不注意な"
+    ],
+    "phonetic": "/ˈrekləs/",
+    "etymology": "古英語 reccan（気にかける）+ -less（〜がない）→ 結果や危険をまるで気にかけない様子。",
+    "exampleEn": "Strict traffic penalties were introduced to discourage reckless driving along narrow residential streets.",
+    "exampleJa": "狭い住宅街の道路での無謀な運転を抑止するため、厳しい交通罰則が導入された。",
+    "confusables": "careless（不注意な）より危険性が高く「向こう見ず」。対義語に cautious（慎重な）、reckless of（〜を顧みない）。",
+    "themeTag": "評価・価値"
+  },
+  {
+    "id": 1885,
+    "part": 3,
+    "section": 19,
+    "word": "furious",
+    "pos": "形容詞",
+    "meaning": "激怒した，猛烈な",
+    "subMeanings": [
+      "烈火のごとく怒った",
+      "激しい",
+      "狂暴な"
+    ],
+    "phonetic": "/ˈfjʊriəs/",
+    "etymology": "ラテン語 furia（激怒・復讐の女神）+ -ous → 抑えきれないほどの怒りや勢いに満ちた状態。",
+    "exampleEn": "Local residents became furious when they learned the factory had secretly polluted the community river.",
+    "exampleJa": "工場が地域の川を密かに汚染していたと知ったとき、地元住民たちは激怒した。",
+    "confusables": "curious（好奇心の強い）と1文字違いで要注意！名詞 fury（激怒）、類義語に enraged（激怒した）。",
+    "themeTag": "感情・心理"
+  },
+  {
+    "id": 1886,
+    "part": 3,
+    "section": 19,
+    "word": "eloquent",
+    "pos": "形容詞",
+    "meaning": "雄弁な，説得力のある",
+    "subMeanings": [
+      "能弁な",
+      "表現力豊かな",
+      "雄弁に物語る"
+    ],
+    "phonetic": "/ˈeləkwənt/",
+    "etymology": "e-（外へ）+ loqu（話す）+ -ent → 思いや論理を淀みなく外へ語り出す姿。colloquial と同根。",
+    "exampleEn": "Her eloquent speech at the international summit persuaded several skeptical nations to sign the climate treaty.",
+    "exampleJa": "国際サミットでの彼女の雄弁な演説は、懐疑的だった数か国に気候条約へ署名させる説得力があった。",
+    "confusables": "fluent（流暢な：話し方の滑らかさ）に対し eloquent は「説得力・感動を伴う雄弁さ」。名詞 eloquence。",
+    "themeTag": "伝達・言語"
+  },
+  {
+    "id": 1887,
+    "part": 3,
+    "section": 19,
+    "word": "juvenile",
+    "pos": "形容詞",
+    "meaning": "青少年の",
+    "subMeanings": [
+      "少年の",
+      "子どもっぽい",
+      "未熟な"
+    ],
+    "phonetic": "/ˈdʒuːvənl/",
+    "etymology": "ラテン語 juvenis（若い）由来。junior（年下の）や rejuvenate（若返らせる）と同根。",
+    "exampleEn": "Community mentoring programs have proven effective in reducing juvenile crime rates in large cities.",
+    "exampleJa": "地域のメンター制度は、大都市における青少年犯罪率の低減に効果があることが証明されている。",
+    "confusables": "adolescent（思春期の）、adult（⇔ 成人の）と対比。juvenile delinquency（少年非行）は社会問題長文の定番語句。",
+    "themeTag": "社会・政治"
+  },
+  {
+    "id": 1888,
+    "part": 3,
+    "section": 19,
+    "word": "notorious",
+    "pos": "形容詞",
+    "meaning": "悪名高い",
+    "subMeanings": [
+      "よく知られた（悪い意味で）",
+      "評判の悪い"
+    ],
+    "phonetic": "/noʊˈtɔːriəs/",
+    "etymology": "ラテン語 notus（よく知られた）由来。note や notable と同根だが、悪いことで有名な意味に特化。",
+    "exampleEn": "That narrow mountain highway is notorious for sudden fog and treacherous icy curves during winter.",
+    "exampleJa": "その狭い山岳幹線道路は、冬場に突然の霧や危険な凍結カーブが発生することで悪名高い。",
+    "confusables": "infamous（≒ 悪名高い）が類義語。famous（有名な：良い・中立的）との明確な違いを押さえる。",
+    "themeTag": "評価・価値"
+  },
+  {
+    "id": 1889,
+    "part": 3,
+    "section": 19,
+    "word": "timid",
+    "pos": "形容詞",
+    "meaning": "臆病な，内気な",
+    "subMeanings": [
+      "気の弱い",
+      "おどおどした",
+      "控えめな"
+    ],
+    "phonetic": "/ˈtɪmɪd/",
+    "etymology": "ラテン語 timere（恐れる）+ -id → すぐにおじけづいてしまう性質。intimidate（脅す）と同根。",
+    "exampleEn": "Although the rescued puppy seemed timid at first, it soon became playful around friendly family members.",
+    "exampleJa": "保護された子犬は最初こそ臆病に見えたが、優しい家族のそばですぐに遊び好きになった。",
+    "confusables": "bold（⇔ 大胆な）、brave（⇔ 勇敢な）が対義語。tepid（ぬるい）、humid（湿気のある：1890）と綴り注意。",
+    "themeTag": "感情・心理"
+  },
+  {
+    "id": 1890,
+    "part": 3,
+    "section": 19,
+    "word": "humid",
+    "pos": "形容詞",
+    "meaning": "湿気のある",
+    "subMeanings": [
+      "蒸し暑い",
+      "湿潤な",
+      "じめじめした"
+    ],
+    "phonetic": "/ˈhjuːmɪd/",
+    "etymology": "ラテン語 humere（湿っている）+ -id → 空気中に水分が多く含まれている状態。名詞 humidity。",
+    "exampleEn": "Traditional wooden houses in Japan were designed with wide windows to stay cool during humid summers.",
+    "exampleJa": "日本の伝統的な木造住宅は、湿気の多い夏の間も涼しく過ごせるよう広い窓を備えて設計されていた。",
+    "confusables": "muggy（≒ 蒸し暑い）、damp（湿っぽい）が類義語、arid（⇔ 乾燥した）が対義語。humble（謙虚な）と綴り注意。",
+    "themeTag": "自然・環境"
+  },
+  {
+    "id": 1891,
+    "part": 3,
+    "section": 19,
+    "word": "contagious",
+    "pos": "形容詞",
+    "meaning": "感染性の，病気を伝染する",
+    "subMeanings": [
+      "接触伝染性の",
+      "（笑い・感情などが）うつりやすい"
+    ],
+    "phonetic": "/kənˈteɪdʒəs/",
+    "etymology": "con-（共に）+ tag（触れる）+ -ious → 接触を通じて人や感情が次々に移るイメージ。contact と同根。",
+    "exampleEn": "Health officials advised students with contagious seasonal flu to stay home until they fully recovered.",
+    "exampleJa": "保健当局は、感染性のある季節性インフルエンザにかかった生徒に対し、完治するまで自宅療養するよう助言した。",
+    "confusables": "infectious（感染性の：病原体全般）と類義。courageous（勇敢な）と綴り・語尾の混同に注意。",
+    "themeTag": "健康・身体"
+  },
+  {
+    "id": 1892,
+    "part": 3,
+    "section": 19,
+    "word": "cynical",
+    "pos": "形容詞",
+    "meaning": "冷笑的な，皮肉な",
+    "subMeanings": [
+      "人を信じない",
+      "ひねくれた",
+      "シニカルな"
+    ],
+    "phonetic": "/ˈsɪnɪkl/",
+    "etymology": "古代ギリシャの犬儒学派（kynikos「犬のような」）に由来。世間の偽善を冷ややかに批判した姿勢から。",
+    "exampleEn": "Repeated political scandals have made many young voters increasingly cynical about official election promises.",
+    "exampleJa": "相次ぐ政治スキャンダルにより、多くの若い有権者は公式の選挙公約に対してますます冷笑的になっている。",
+    "confusables": "skeptical（懐疑的な）、sarcastic（嫌味な・皮肉な）とニュアンス比較。clinical（臨床の）と綴り注意。",
+    "themeTag": "思考・判断"
+  },
+  {
+    "id": 1893,
+    "part": 3,
+    "section": 19,
+    "word": "dumb",
+    "pos": "形容詞",
+    "meaning": "ばかげた，無言の",
+    "subMeanings": [
+      "口のきけない",
+      "間抜けな",
+      "唖然とした"
+    ],
+    "phonetic": "/dʌm/",
+    "etymology": "古英語 dumb（声の出ない・無言の）に由来。b は黙字。口語では「ばかげた」の意味で頻用。",
+    "exampleEn": "Looking back on the incident, he admitted it had been a dumb mistake to ignore the warning.",
+    "exampleJa": "その出来事を振り返って、彼は警告を無視したのはばかげた過ちだったと認めた。",
+    "confusables": "numb（麻痺した：1898）と1文字違いで両方とも b が黙字！deaf（耳の聞こえない）、mute（無言の）と対比。",
+    "themeTag": "評価・価値"
+  },
+  {
+    "id": 1894,
+    "part": 3,
+    "section": 19,
+    "word": "monotonous",
+    "pos": "形容詞",
+    "meaning": "単調な",
+    "subMeanings": [
+      "変化のない",
+      "退屈な",
+      "一本調子の"
+    ],
+    "phonetic": "/məˈnɑːtənəs/",
+    "etymology": "mono-（単一の）+ tone（音調）+ -ous → ずっと同じ音調が続いて変化に乏しい様子。",
+    "exampleEn": "Automated robots are increasingly replacing human workers in highly repetitive and monotonous factory assembly tasks.",
+    "exampleJa": "自動化されたロボットは、反復性が極めて高く単調な工場の組み立て作業においてますます人間の労働者に取って代わっている。",
+    "confusables": "tedious（退屈な）が類義語、varied（⇔ 多彩な）が対義語。autonomous（自律的な）と綴り注意。",
+    "themeTag": "状態・性質"
+  },
+  {
+    "id": 1895,
+    "part": 3,
+    "section": 19,
+    "word": "perpetual",
+    "pos": "形容詞",
+    "meaning": "永続的な，ひっきりなしの",
+    "subMeanings": [
+      "絶え間ない",
+      "永久の",
+      "終わりのない"
+    ],
+    "phonetic": "/pərˈpetʃuəl/",
+    "etymology": "per-（ずっと通して）+ pet（求める・進む）→ 途切れることなくずっと進み続けるイメージ。",
+    "exampleEn": "In many bustling megacities, residents live under the perpetual glow of streetlights even late at night.",
+    "exampleJa": "活気あふれる多くの大都市では、住民たちは深夜でさえ途切れることのない街灯の明かりの下で暮らしている。",
+    "confusables": "permanent（永久の）、eternal（永遠の）が類義語、temporary（⇔ 一時的な）が対義語。perceptual（知覚の）と綴り注意。",
+    "themeTag": "時間・空間"
+  },
+  {
+    "id": 1896,
+    "part": 3,
+    "section": 19,
+    "word": "dizzy",
+    "pos": "形容詞",
+    "meaning": "目まいがする，当惑した",
+    "subMeanings": [
+      "くらくらする",
+      "目が回るような"
+    ],
+    "phonetic": "/ˈdɪzi/",
+    "etymology": "古英語 dysig（愚かな・ぼうっとした）に由来。頭がふらふらして平衡感覚を失う状態を表す。",
+    "exampleEn": "Standing up too quickly after sitting for hours can occasionally make healthy people feel briefly dizzy.",
+    "exampleJa": "何時間も座った後に急いで立ち上がると、健康な人でも時として一瞬目まいがすることがある。",
+    "confusables": "drowsy（眠い）、faint（気が遠くなる）、fuzzy（ぼんやりした）と状態を表す形容詞を整理。",
+    "themeTag": "健康・身体"
+  },
+  {
+    "id": 1897,
+    "part": 3,
+    "section": 19,
+    "word": "weary",
+    "pos": "形容詞",
+    "meaning": "疲れ果てた，うんざりした",
+    "subMeanings": [
+      "くたびれた",
+      "飽き飽きした"
+    ],
+    "phonetic": "/ˈwɪri/",
+    "etymology": "古英語 wērig（疲れ切った）に由来。肉体的な疲労だけでなく、長期の困難への精神的うんざり感も表す。",
+    "exampleEn": "After negotiating late into the night, the weary delegates finally agreed to postpone further talks until morning.",
+    "exampleJa": "夜遅くまで交渉を続けた後、疲れ果てた代表団はついにさらなる協議を翌朝まで延期することに同意した。",
+    "confusables": "wary（用心深い：eの有無で超頻出混同！）。be weary of（〜にうんざりしている）、類義語に exhausted（疲れ果てた）。",
+    "themeTag": "健康・身体"
+  },
+  {
+    "id": 1898,
+    "part": 3,
+    "section": 19,
+    "word": "numb",
+    "pos": "形容詞",
+    "meaning": "麻痺した，無感覚な",
+    "subMeanings": [
+      "かじかんだ",
+      "ぼう然とした",
+      "しびれた"
+    ],
+    "phonetic": "/nʌm/",
+    "etymology": "古英語 numen（奪い取られた）に由来。寒さや衝撃によって感覚を奪われた状態。b は黙字。",
+    "exampleEn": "Without warm wool gloves, her fingers quickly grew numb while she cleared snow from the driveway.",
+    "exampleJa": "暖かいウールの手袋をしていなかったため、車道の雪かきをしているうちに彼女の指はすぐに感覚が麻痺した。",
+    "confusables": "dumb（ばかげた・無言の：1893）と1文字違いでどちらも b が黙字。類義語に paralyzed（麻痺した）。",
+    "themeTag": "健康・身体"
+  },
+  {
+    "id": 1899,
+    "part": 3,
+    "section": 19,
+    "word": "mortal",
+    "pos": "形容詞",
+    "meaning": "致命的な，死すべき",
+    "subMeanings": [
+      "死を免れない",
+      "人間の",
+      "命にかかわる"
+    ],
+    "phonetic": "/ˈmɔːrtl/",
+    "etymology": "ラテン語 mors（死）+ -al → 死につながる、あるいは必ず死ぬ運命にあること。mortgage と同根。",
+    "exampleEn": "Ancient philosophers repeatedly reminded ambitious rulers that every human being is ultimately fragile and mortal.",
+    "exampleJa": "古代の哲学者たちは野心的な統治者に対し、あらゆる人間は究極的にはもろく死すべき存在であると繰り返し説いた。",
+    "confusables": "fatal（≒ 致命的な）が類義語、immortal（⇔ 不死の）が対義語。moral（道徳の：tの有無で超頻出混同！）に注意。",
+    "themeTag": "健康・身体"
+  },
+  {
+    "id": 1900,
+    "part": 3,
+    "section": 19,
+    "word": "zealous",
+    "pos": "形容詞",
+    "meaning": "熱心な，熱狂的な",
+    "subMeanings": [
+      "情熱的な",
+      "熱意にあふれた"
+    ],
+    "phonetic": "/ˈzeləs/",
+    "etymology": "ギリシャ語 zēlos（熱意・激しい情熱）+ -ous → 信念や目標に向けて燃えるような熱意を持つ姿。",
+    "exampleEn": "A small group of zealous volunteers worked every weekend to restore the historic coastal wetland.",
+    "exampleJa": "熱心なボランティアの小グループが、歴史ある沿岸湿原を復元するため毎週末作業にあたった。",
+    "confusables": "jealous（嫉妬深い：語源は同じだが意味が大きく異なる超頻出混同！）。名詞 zeal（熱意）、類義語に enthusiastic。",
+    "themeTag": "感情・心理"
+  }
+]
