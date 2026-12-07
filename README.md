@@ -28,12 +28,20 @@
    - Section別マスター進捗バー、同一端末内ランキング、PIN変更、JSONバックアップ／復元。
    - 外部フォント非依存・Service Worker（`sw.js`）自動生成・`version.json` 定期チェックによる強制アップデート＆キャッシュ削除ボタンを搭載。
 
+## Anki デッキ（`.apkg`）ダウンロード
+
+同じ全1,900語データセットから生成した Anki パッケージ（Part/Section/50語サブデッキ・みんはや風4択文字パネルカード内蔵）を [`anki/`](./anki/README.md) に同梱しています：
+
+- [target1900-minhaya-full.apkg](./anki/target1900-minhaya-full.apkg)（全3モード：日→英4択パネル／英→日確認／日→英タイピング、計5,700カード）
+- [target1900-minhaya-panel-only.apkg](./anki/target1900-minhaya-panel-only.apkg)（日→英4択パネル専用、計1,900カード）
+
 ## 開発・検証コマンド
 
 ```bash
 npm install
 npm run data:bundle    # data/sections/section-01..19.json を自動検証し src/data/words.json を生成
 npm run docs:generate  # docs/ 配下の体系学習MarkdownとUTF-8 BOM付きCSVを生成
+npm run anki:generate  # anki/ 配下の .apkg デッキ2種を生成
 npm run icons:generate # public/icons/ 配下のPWAアイコンPNGを生成
 npm test               # node --test による全自動テストを実行
 npm run typecheck      # tsc --noEmit 型チェック

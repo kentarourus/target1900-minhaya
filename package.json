@@ -10,6 +10,7 @@
     "typecheck": "tsc --noEmit",
     "data:bundle": "node scripts/validate-and-bundle.mjs",
     "docs:generate": "node scripts/generate-docs.mjs",
+    "anki:generate": "python scripts/generate-anki.py",
     "icons:generate": "node scripts/generate-icons.mjs",
     "test": "node --test tests/*.test.mjs"
   },
